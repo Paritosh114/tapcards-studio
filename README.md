@@ -35,4 +35,4 @@ Designer & front-end engineer — visual design, theme architecture, the animati
 
 ---
 
-<sub>© TapCards LLC. Branding and theme source belong to TapCards LLC. This case study is for portfolio purposes.</sub>
+<sub>Designed & built by me, founder of TapCards LLC.</sub>
